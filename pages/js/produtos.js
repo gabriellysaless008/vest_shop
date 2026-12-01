@@ -80,18 +80,13 @@ async function carregarProdutos() {
             nome.textContent = produto.nome;
 
             const detalhes = document.createElement('p');
-            detalhes.textContent =
-                `${produto.marca} · Tamanho ${produto.tamanho}`;
+            detalhes.textContent =`${produto.marca} · Tamanho ${produto.tamanho}`;
 
             const preco = document.createElement('p');
-            preco.textContent =
-                `R$ ${Number(produto.preco_base_brl)
-                    .toFixed(2)
-                    .replace('.', ',')}`;
+            preco.textContent = `R$ ${Number(produto.preco_base_brl).toFixed(2).replace('.', ',')}`;
 
             const estoque = document.createElement('p');
-            estoque.textContent =
-                `Estoque: ${produto.quantidade_estoque} · Status: ${produto.status}`;
+            estoque.textContent =`Estoque: ${produto.quantidade_estoque} · Status: ${produto.status}`;
 
             const botoes = document.createElement('div');
             botoes.className = 'acoes-produto';

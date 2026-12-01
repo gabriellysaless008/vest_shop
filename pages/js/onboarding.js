@@ -69,7 +69,7 @@ async function finalizarOnboarding() {
 
         if (response.status === 200) {
             console.log("Onboarding concluído!");
-            window.location.href = "index.html";
+            window.location.href = "home.html";
         }
 
     } catch (error) {

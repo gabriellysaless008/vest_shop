@@ -1,0 +1,131 @@
+
+/* Central de notificações */
+
+.notifications-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 40px auto;
+    color: #222;
+}
+
+.notifications-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.notifications-header h1 {
+    font-size: 24px;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.notifications-header p {
+    font-size: 13px;
+    color: #777;
+}
+
+/* Lista de notificações */
+
+.notifications-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.notification-card {
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: background 0.2s ease;
+}
+
+.notification-card:hover {
+    background: #fafafa;
+}
+
+.notification-card h3 {
+    margin: 0;
+    color: #222;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.notification-card p {
+    margin: 0;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Informações da notificação */
+
+.notification-info {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 5px;
+}
+
+.notification-info small {
+    color: #888;
+    font-size: 11px;
+}
+
+/* Status */
+
+.notification-status {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.notification-status.enviada {
+    color: #287a45;
+}
+
+.notification-status.pendente {
+    color: #a66b16;
+}
+
+/* Quando não houver notificações */
+
+.notifications-empty {
+    padding: 40px 20px;
+    text-align: center;
+    color: #888;
+    font-size: 13px;
+    border: 1px solid #e5e5e5;
+    background: #fff;
+}
+
+/* Responsividade */
+
+@media (max-width: 600px) {
+
+    .notifications-container {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .notifications-header {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .notifications-header h1 {
+        font-size: 20px;
+    }
+
+    .notification-card {
+        padding: 16px;
+    }
+
+}
