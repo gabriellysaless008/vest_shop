@@ -61,7 +61,7 @@ async function finalizarOnboarding() {
 
     try {
 
-        const response = await axios.put(`http://localhost:3000/usuario/${idUsuario}/onboarding`, {}, {withCredentials: true});
+        const response = await axios.put(`http://localhost:3000/usuario/${idUsuario}/onboarding`);
 
 
         console.log("Resposta do servidor:");

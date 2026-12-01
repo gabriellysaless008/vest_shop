@@ -1,4 +1,3 @@
-
 const formularioProduto = document.getElementById('form-produto');
 const mensagemProduto = document.getElementById('mensagem-produto');
 const listaProdutos = document.getElementById('lista-produtos');

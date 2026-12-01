@@ -13,9 +13,9 @@ function pegarDados() {
     return usuario;
 }
 
-async function login(event) {
+async function login() {
 
-    event.preventDefault();
+    //event.preventDefault();
 
     console.log("Chamou o login");
 
@@ -23,10 +23,11 @@ async function login(event) {
 
         const usuario = pegarDados();
 
-        console.log("Enviando para o servidor");
 
-        const response = await axios.post("http://localhost:3000/login", usuario ,{ withCredentials: true });
+        //const response = await axios.post("http://localhost:3000/login", usuario ,{ withCredentials: true });
+        const response = await axios.post("http://localhost:3000/login", usuario);
 
+        console.log("RESPONSE ----> ", response);
 
         console.log("Resposta do servidor:");
         console.log(response.data);
@@ -48,7 +49,7 @@ async function login(event) {
 
                 console.log("Onboarding já concluído. Indo para a Home.");
 
-                window.location.href = "index.html";
+                window.location.href = "home.html";
 
             } else {
 
