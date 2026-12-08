@@ -3,7 +3,7 @@ async function carregarNotificacoes() {
     const lista = document.getElementById("listaNotificacoes");
 
     // ID do usuario para teste
-    const idUsuario = 1;
+    const idUsuario = localStorage.getItem('id_usuario');
 
     try {
 
